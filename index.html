@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brosny — Computer Scientist &amp; Systems Engineer</title>
+  <meta name="description" content="Editorial portfolio of Brosny, a computer scientist and systems engineer specializing in distributed systems, applied machine learning, and high-performance software architecture." />
+  <meta name="theme-color" content="#F5F4F0" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Archival Paper Grain Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Fast Editorial Intro Curtain -->
+  <div class="intro-curtain" id="introCurtain" aria-hidden="true">
+    <div class="intro-curtain__inner">
+      <span class="intro-curtain__brand">Brosny<span class="accent-dot">.</span></span>
+      <span class="intro-curtain__meta">PORTFOLIO &mdash; ED. 2026</span>
+    </div>
+  </div>
+
+  <!-- Minimal Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Editorial Cursor (desktop pointer only) -->
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <span class="custom-cursor__label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Persistent Floating Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner container">
+      <a href="#top" class="brand" aria-label="Brosny home">
+        <span class="brand__mark">Brosny<span class="accent-dot">.</span></span>
+        <span class="brand__sub">CS &amp; Systems</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work" class="site-nav__link" data-nav="work">Work</a>
+        <a href="#capabilities" class="site-nav__link" data-nav="capabilities">Capabilities</a>
+        <a href="#research" class="site-nav__link" data-nav="research">Research</a>
+        <a href="#experience" class="site-nav__link" data-nav="experience">Experience</a>
+        <a href="#about" class="site-nav__link" data-nav="about">About</a>
+        <span class="site-nav__indicator" id="navIndicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill" title="Open to research roles, systems engineering, and advisory">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span class="status-pill__text">Available</span>
+        </span>
+        <a href="#contact" class="btn btn--pill btn--dark magnetic">
+          <span>Inquire</span>
+          <span class="btn__arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+      <a href="#work" class="mobile-drawer__link"><span>01</span>Selected Work</a>
+      <a href="#capabilities" class="mobile-drawer__link"><span>02</span>Capabilities</a>
+      <a href="#research" class="mobile-drawer__link"><span>03</span>Research</a>
+      <a href="#experience" class="mobile-drawer__link"><span>04</span>Experience</a>
+      <a href="#about" class="mobile-drawer__link"><span>05</span>Principles</a>
+      <a href="#contact" class="mobile-drawer__link"><span>06</span>Contact</a>
+    </nav>
+    <div class="mobile-drawer__footer">
+      <p class="mono-label">hello@brosny.dev</p>
+      <p class="mobile-drawer__note">Open to select roles &amp; advisory</p>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__eyebrow hero-animate" style="--d: 0.1s">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span class="mono-label">00 &mdash; Computer Scientist &amp; Systems Architect</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="mask-line"><span class="mask-inner" style="--d: 0.18s">Engineering</span></span>
+            <span class="mask-line"><span class="mask-inner" style="--d: 0.28s"><em>resilient</em> systems</span></span>
+            <span class="mask-line"><span class="mask-inner" style="--d: 0.38s">for complex scale.</span></span>
+          </h1>
+
+          <p class="hero__lead hero-animate" style="--d: 0.48s">
+            I design and build fault-tolerant distributed infrastructure, efficient machine
+            learning runtimes, and principled software architectures &mdash; combining algorithmic
+            rigor with calm, durable corporate engineering.
+          </p>
+
+          <div class="hero__cta hero-animate" style="--d: 0.56s">
+            <a href="#work" class="btn btn--primary magnetic">
+              <span>Explore Selected Work</span>
+              <span class="btn__arrow" aria-hidden="true">&#8595;</span>
+            </a>
+            <button type="button" class="btn btn--ghost" id="downloadCvBtn">
+              <span>Curriculum Vitae</span>
+              <span class="btn__arrow" aria-hidden="true">&#8599;</span>
+            </button>
+          </div>
+
+          <div class="hero__meta hero-animate" style="--d: 0.64s">
+            <div class="hero__meta-item">
+              <span class="mono-label">Focus</span>
+              <span>Distributed Systems &middot; Applied ML &middot; Compilers</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="mono-label">Practice</span>
+              <span>Research to Production Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-animate" style="--d: 0.32s">
+          <figure class="hero-frame" data-parallax="0.06">
+            <div class="hero-frame__media">
+              <img src="assets/hero-abstract.jpg" alt="Minimalist travertine stone and frosted glass sculpture representing precision systems engineering" />
+            </div>
+            <figcaption class="hero-frame__caption">
+              <span class="mono-label">FIG 01 &mdash; Architectural Study</span>
+              <span class="mono-label">Smoke / Travertine</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-badge" data-parallax="-0.05">
+            <span class="mono-label hero-badge__label">Core Impact</span>
+            <p class="hero-badge__value">&minus;42% <span class="hero-badge__unit">P99</span></p>
+            <p class="hero-badge__desc">Tail latency reduction across production pipelines</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Cue -->
+      <div class="container hero__scroll-row">
+        <a href="#metrics" class="scroll-cue" aria-label="Scroll to overview metrics">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span class="mono-label">Scroll to explore</span>
+        </a>
+        <div class="hero__edition mono-label">INDEX &mdash; 2020 &mdash; 2026</div>
+      </div>
+    </section>
+
+    <!-- ==================== METRICS STRIP ==================== -->
+    <section class="metrics" id="metrics" aria-label="Key engineering metrics">
+      <div class="container">
+        <div class="metrics__grid">
+          <article class="metric" data-reveal style="--rd: 0s">
+            <span class="mono-label metric__index">A.01</span>
+            <p class="metric__value">
+              <span class="count-up" data-target="99.995" data-decimals="3">0</span><span class="metric__suffix">%</span>
+            </p>
+            <p class="metric__label">Availability target across fault-tolerant cluster workloads</p>
+          </article>
+
+          <article class="metric" data-reveal style="--rd: 0.08s">
+            <span class="mono-label metric__index">A.02</span>
+            <p class="metric__value">
+              <span class="count-up" data-target="38" data-decimals="0">0</span><span class="metric__suffix">ms</span>
+            </p>
+            <p class="metric__label">Median P99 response latency achieved under peak load</p>
+          </article>
+
+          <article class="metric" data-reveal style="--rd: 0.16s">
+            <span class="mono-label metric__index">A.03</span>
+            <p class="metric__value">
+              <span class="count-up" data-target="14" data-decimals="0">0</span><span class="metric__suffix">+</span>
+            </p>
+            <p class="metric__label">Production systems, libraries, and runtimes shipped</p>
+          </article>
+
+          <article class="metric" data-reveal style="--rd: 0.24s">
+            <span class="mono-label metric__index">A.04</span>
+            <p class="metric__value">
+              <span class="count-up" data-target="6" data-decimals="0">0</span><span class="metric__suffix"></span>
+            </p>
+            <p class="metric__label">Technical whitepapers, essays, and peer-reviewed notes</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED WORK ==================== -->
+    <section class="section section--smoke" id="work">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="mono-label section-index">01 &mdash; Selected Systems</span>
+            <h2 class="section-title">Featured case studies &amp; <em>engineering work</em>.</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-intro">
+              Representative systems spanning consensus protocols, inference acceleration,
+              query optimization, and observability infrastructure. Select any entry for the
+              full architectural brief.
+            </p>
+          </div>
+        </div>
+
+        <!-- Animated Filter Bar -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline" data-reveal style="--rd: 0.08s">
+          <div class="filter-bar__track" id="filterTrack">
+            <span class="filter-bar__pill" id="filterPill" aria-hidden="true"></span>
+            <button type="button" role="tab" class="filter-btn is-active" aria-selected="true" data-filter="all">All Works</button>
+            <button type="button" role="tab" class="filter-btn" aria-selected="false" data-filter="distributed">Distributed Systems</button>
+            <button type="button" role="tab" class="filter-btn" aria-selected="false" data-filter="ml">Applied ML</button>
+            <button type="button" role="tab" class="filter-btn" aria-selected="false" data-filter="compilers">Compilers &amp; Tooling</button>
+          </div>
+          <span class="mono-label filter-count" id="filterCount">04 entries</span>
+        </div>
+
+        <!-- Case Study Editorial Grid -->
+        <div class="work-grid" id="workGrid">
+          <!-- Card 1 -->
+          <article class="project-card project-card--featured" data-category="distributed" data-project="kestrel" data-reveal data-cursor="View">
+            <div class="project-card__media">
+              <img src="assets/project-distributed.jpg" alt="Abstract architectural diagram of distributed nodes rendered in smoke white and beige plaster" loading="lazy" />
+              <div class="project-card__overlay">
+                <span class="mono-label">Read Case Study &#8599;</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="mono-label">01 / Distributed Systems</span>
+                <span class="mono-label">2026</span>
+              </div>
+              <h3 class="project-card__title">Kestrel Consensus Engine</h3>
+              <p class="project-card__summary">
+                A deterministic Raft-based state replication engine with zero-copy snapshot
+                streaming, built for geo-distributed configuration and metadata workloads.
+              </p>
+              <div class="project-card__footer">
+                <div class="tag-row">
+                  <span class="tag">Rust</span>
+                  <span class="tag">Raft</span>
+                  <span class="tag">gRPC</span>
+                  <span class="tag">io_uring</span>
+                </div>
+                <span class="project-card__metric mono-label">1.2M ops/s</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card" data-category="ml" data-project="vellum" data-reveal style="--rd: 0.08s" data-cursor="View">
+            <div class="project-card__media">
+              <img src="assets/project-ml.jpg" alt="Sculptural ceramic and linen tensor waves representing machine learning optimization" loading="lazy" />
+              <div class="project-card__overlay">
+                <span class="mono-label">Read Case Study &#8599;</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="mono-label">02 / Applied ML</span>
+                <span class="mono-label">2025</span>
+              </div>
+              <h3 class="project-card__title">Vellum Inference Runtime</h3>
+              <p class="project-card__summary">
+                Low-latency serving layer combining continuous batching, INT8 quantization,
+                and paged KV-cache memory management for production language models.
+              </p>
+              <div class="project-card__footer">
+                <div class="tag-row">
+                  <span class="tag">C++20</span>
+                  <span class="tag">CUDA</span>
+                  <span class="tag">Python</span>
+                </div>
+                <span class="project-card__metric mono-label">3.1&times; throughput</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card" data-category="compilers" data-project="meridian" data-reveal style="--rd: 0.06s" data-cursor="View">
+            <div class="project-card__media">
+              <img src="assets/project-compiler.jpg" alt="Interlocking limestone beige and smoke-white modular blocks depicting structured compiler architecture" loading="lazy" />
+              <div class="project-card__overlay">
+                <span class="mono-label">Read Case Study &#8599;</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="mono-label">03 / Compilers &amp; Tooling</span>
+                <span class="mono-label">2025</span>
+              </div>
+              <h3 class="project-card__title">Meridian Query Compiler</h3>
+              <p class="project-card__summary">
+                Vectorized SQL-to-bytecode compiler featuring cost-based join reordering,
+                predicate pushdown, and adaptive execution plans for analytical engines.
+              </p>
+              <div class="project-card__footer">
+                <div class="tag-row">
+                  <span class="tag">Rust</span>
+                  <span class="tag">LLVM</span>
+                  <span class="tag">Arrow</span>
+                </div>
+                <span class="project-card__metric mono-label">&minus;61% scan cost</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 (Editorial Architectural SVG Artwork) -->
+          <article class="project-card" data-category="distributed" data-project="atlas" data-reveal style="--rd: 0.14s" data-cursor="View">
+            <div class="project-card__media project-card__media--svg">
+              <svg class="atlas-art" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minimalist editorial topology graphic for Atlas Observability Grid">
+                <rect width="640" height="400" fill="#ECE5D9" />
+                <g stroke="#CBBFA9" stroke-width="1">
+                  <line x1="80" y1="0" x2="80" y2="400" />
+                  <line x1="200" y1="0" x2="200" y2="400" />
+                  <line x1="320" y1="0" x2="320" y2="400" />
+                  <line x1="440" y1="0" x2="440" y2="400" />
+                  <line x1="560" y1="0" x2="560" y2="400" />
+                  <line x1="0" y1="100" x2="640" y2="100" />
+                  <line x1="0" y1="200" x2="640" y2="200" />
+                  <line x1="0" y1="300" x2="640" y2="300" />
+                </g>
+                <g fill="none" stroke="#6E5A44" stroke-width="1.4" opacity="0.85">
+                  <path d="M80 260 C150 260, 150 140, 220 140 L320 140 C380 140, 380 220, 440 220 L560 160" />
+                  <path d="M80 180 C180 180, 200 280, 320 260 C410 245, 440 120, 560 120" stroke-dasharray="4 5" opacity="0.6" />
+                </g>
+                <rect x="190" y="112" width="160" height="56" rx="2" fill="#FAF9F6" stroke="#CFC4B1" />
+                <rect x="206" y="128" width="64" height="6" rx="1" fill="#6E5A44" opacity="0.8" />
+                <rect x="206" y="144" width="118" height="4" rx="1" fill="#B6A894" />
+                <rect x="378" y="192" width="150" height="56" rx="2" fill="#F5F4F0" stroke="#CFC4B1" />
+                <rect x="394" y="208" width="52" height="6" rx="1" fill="#1F1B17" opacity="0.75" />
+                <rect x="394" y="224" width="108" height="4" rx="1" fill="#B6A894" />
+                <circle cx="80" cy="260" r="6" fill="#FAF9F6" stroke="#6E5A44" stroke-width="1.5" />
+                <circle cx="80" cy="180" r="5" fill="#DDD3C2" stroke="#6E5A44" stroke-width="1.2" />
+                <circle cx="320" cy="260" r="6" fill="#6E5A44" />
+                <circle cx="560" cy="160" r="6" fill="#1F1B17" />
+                <circle cx="560" cy="120" r="4" fill="#FAF9F6" stroke="#6E5A44" stroke-width="1.2" />
+                <path class="svg-pulse" d="M80 260 C150 260, 150 140, 220 140 L320 140 C380 140, 380 220, 440 220 L560 160" fill="none" stroke="#1F1B17" stroke-width="1.8" />
+              </svg>
+              <div class="project-card__overlay">
+                <span class="mono-label">Read Case Study &#8599;</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="mono-label">04 / Observability Infrastructure</span>
+                <span class="mono-label">2024</span>
+              </div>
+              <h3 class="project-card__title">Atlas Observability Grid</h3>
+              <p class="project-card__summary">
+                Kernel-level telemetry collector using eBPF ring buffers to stream structured
+                latency traces with less than 0.8% CPU overhead across Kubernetes clusters.
+              </p>
+              <div class="project-card__footer">
+                <div class="tag-row">
+                  <span class="tag">Go</span>
+                  <span class="tag">eBPF</span>
+                  <span class="tag">ClickHouse</span>
+                </div>
+                <span class="project-card__metric mono-label">&lt;0.8% CPU</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPABILITIES (WARM BEIGE BAND) ==================== -->
+    <section class="section section--beige" id="capabilities">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="mono-label section-index">02 &mdash; Engineering Discipline</span>
+            <h2 class="section-title">Core capabilities &amp; <em>technical foundations</em>.</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-intro">
+              Built on formal computer science fundamentals and tested inside high-reliability
+              environments where predictability, maintainability, and latency budgets matter.
+            </p>
+          </div>
+        </div>
+
+        <div class="cap-grid">
+          <article class="cap-card" data-reveal style="--rd: 0s">
+            <div class="cap-card__header">
+              <span class="mono-label">I.</span>
+              <span class="cap-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <rect x="3" y="3" width="6" height="6" />
+                  <rect x="15" y="3" width="6" height="6" />
+                  <rect x="9" y="15" width="6" height="6" />
+                  <path d="M9 6h6M6 9v3a3 3 0 003 3h0M18 9v3a3 3 0 01-3 3h0" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="cap-card__title">Distributed Infrastructure</h3>
+            <p class="cap-card__text">
+              Designing fault-tolerant control planes, replicated storage layers, and
+              event-driven architectures grounded in linearizability and graceful degradation.
+            </p>
+            <ul class="cap-list">
+              <li>Raft &amp; Paxos consensus design</li>
+              <li>Partitioning &amp; multi-region replication</li>
+              <li>High-throughput RPC &amp; streaming</li>
+            </ul>
+          </article>
+
+          <article class="cap-card" data-reveal style="--rd: 0.08s">
+            <div class="cap-card__header">
+              <span class="mono-label">II.</span>
+              <span class="cap-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a13 13 0 010 18M12 3a13 13 0 000 18" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="cap-card__title">Applied Machine Learning</h3>
+            <p class="cap-card__text">
+              Bridging research models and production economics through quantization,
+              retrieval architectures, custom kernels, and disciplined offline evaluation.
+            </p>
+            <ul class="cap-list">
+              <li>LLM inference &amp; batching runtimes</li>
+              <li>Vector indexing &amp; hybrid RAG pipelines</li>
+              <li>GPU memory profiling &amp; quantization</li>
+            </ul>
+          </article>
+
+          <article class="cap-card" data-reveal style="--rd: 0.16s">
+            <div class="cap-card__header">
+              <span class="mono-label">III.</span>
+              <span class="cap-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <path d="M4 7l5 5-5 5M12 17h8" />
+                  <rect x="2" y="3" width="20" height="18" rx="1" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="cap-card__title">Languages &amp; Performance</h3>
+            <p class="cap-card__text">
+              Writing mechanical-sympathy code that respects CPU caches, allocators, and
+              system calls &mdash; backed by flame graphs and deterministic benchmarking.
+            </p>
+            <ul class="cap-list">
+              <li>IR passes &amp; query optimization</li>
+              <li>Memory-safe systems in Rust &amp; C++</li>
+              <li>eBPF tracing &amp; lock-free structures</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Editorial Technical Stack Matrix -->
+        <div class="stack-matrix" data-reveal style="--rd: 0.1s">
+          <div class="stack-matrix__head">
+            <span class="mono-label">Technical Index</span>
+            <span class="mono-label">Production Proficiency</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-row__label">Languages</span>
+            <span class="stack-row__items">Rust, C++20, Go, Python, TypeScript, SQL, x86/ARM Assembly</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-row__label">Systems &amp; Cloud</span>
+            <span class="stack-row__items">Linux Kernel, eBPF, Kubernetes, Docker, gRPC, Kafka, PostgreSQL, ClickHouse, Terraform</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-row__label">ML &amp; Data</span>
+            <span class="stack-row__items">PyTorch, CUDA, Triton, ONNX Runtime, Apache Arrow, Ray, Vector Databases</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-row__label">Theory &amp; Craft</span>
+            <span class="stack-row__items">Algorithms &amp; Complexity, Formal Verification (TLA+), Compilers, Operating Systems, Cryptography</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESEARCH & WRITING ==================== -->
+    <section class="section section--smoke" id="research">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__left">
+            <span class="mono-label section-index">03 &mdash; Research &amp; Writing</span>
+            <h2 class="section-title">Publications, notes &amp; <em>technical essays</em>.</h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-intro">
+              Selected technical writing examining trade-offs in concurrency, memory efficiency,
+              and verification. Click any entry to expand the abstract.
+            </p>
+          </div>
+        </div>
+
+        <div class="pub-list" data-reveal style="--rd: 0.08s">
+          <!-- Paper 1 -->
+          <article class="pub-item">
+            <button class="pub-item__trigger" type="button" aria-expanded="false">
+              <span class="mono-label pub-item__year">2026</span>
+              <span class="pub-item__main">
+                <span class="pub-item__title">Deterministic Simulation Testing for Multi-Raft Storage Engines</span>
+                <span class="pub-item__venue">Systems Engineering Monograph &middot; Preprint</span>
+              </span>
+              <span class="mono-label pub-item__tag">Paper</span>
+              <span class="pub-item__toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="pub-item__panel">
+              <div class="pub-item__content">
+                <p>
+                  Demonstrates how replacing non-deterministic OS timers, sockets, and filesystem
+                  syscalls with a single-threaded seeded event loop uncovers subtle split-brain
+                  and linearizability regressions orders of magnitude faster than chaos testing in
+                  staging clusters.
+                </p>
+                <div class="pub-item__links">
+                  <span class="mono-label">Keywords: Raft &middot; DST &middot; Fault Injection</span>
+                  <a href="#contact" class="inline-link">Request PDF &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Paper 2 -->
+          <article class="pub-item">
+            <button class="pub-item__trigger" type="button" aria-expanded="false">
+              <span class="mono-label pub-item__year">2025</span>
+              <span class="pub-item__main">
+                <span class="pub-item__title">Memory-Bounded KV-Cache Eviction Under Bursty Enterprise Traffic</span>
+                <span class="pub-item__venue">Applied ML Infrastructure Notes</span>
+              </span>
+              <span class="mono-label pub-item__tag">Essay</span>
+              <span class="pub-item__toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="pub-item__panel">
+              <div class="pub-item__content">
+                <p>
+                  Compares LRU, prefix-aware scoring, and utility-weighted eviction policies for
+                  shared multi-tenant GPU memory pools, showing a 27% reduction in tail preemption
+                  latency without sacrificing output quality.
+                </p>
+                <div class="pub-item__links">
+                  <span class="mono-label">Keywords: LLM Serving &middot; CUDA &middot; Scheduling</span>
+                  <a href="#contact" class="inline-link">Read Notes &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Paper 3 -->
+          <article class="pub-item">
+            <button class="pub-item__trigger" type="button" aria-expanded="false">
+              <span class="mono-label pub-item__year">2025</span>
+              <span class="pub-item__main">
+                <span class="pub-item__title">Zero-Allocation Parsing Techniques for High-Frequency Telemetry Streams</span>
+                <span class="pub-item__venue">Engineering Journal &middot; Issue 14</span>
+              </span>
+              <span class="mono-label pub-item__tag">Article</span>
+              <span class="pub-item__toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="pub-item__panel">
+              <div class="pub-item__content">
+                <p>
+                  A practical benchmark walkthrough comparing arena allocation, SIMD lane scanning,
+                  and borrowed slice views in Rust and Go when ingesting millions of structured
+                  spans per second on commodity cloud hardware.
+                </p>
+                <div class="pub-item__links">
+                  <span class="mono-label">Keywords: SIMD &middot; Rust &middot; Profiling</span>
+                  <a href="#contact" class="inline-link">Read Notes &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Paper 4 -->
+          <article class="pub-item">
+            <button class="pub-item__trigger" type="button" aria-expanded="false">
+              <span class="mono-label pub-item__year">2024</span>
+              <span class="pub-item__main">
+                <span class="pub-item__title">Formalizing Graceful Degradation in Service Meshes Using TLA+</span>
+                <span class="pub-item__venue">Distributed Computing Symposium &middot; Workshop</span>
+              </span>
+              <span class="mono-label pub-item__tag">Workshop</span>
+              <span class="pub-item__toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="pub-item__panel">
+              <div class="pub-item__content">
+                <p>
+                  Models adaptive retry budgets and circuit-breaker thresholds as state machines,
+                  identifying metastable failure cycles triggered by synchronized client backoff
+                  during transient regional packet loss.
+                </p>
+                <div class="pub-item__links">
+                  <span class="mono-label">Keywords: TLA+ &middot; Reliability &middot; Load Shedding</span>
+                  <a href="#contact" class="inline-link">Request PDF &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & EDUCATION ==================== -->
+    <section class="section section--soft" id="experience">
+      <div class="container experience__layout">
+        <div class="experience__sticky" data-reveal>
+          <span class="mono-label section-index">04 &mdash; Curriculum Vitae</span>
+          <h2 class="section-title">Experience &amp; <em>academic pedigree</em>.</h2>
+          <p class="section-intro">
+            A progression from formal computer science research into owning end-to-end
+            distributed architectures and engineering reliability at scale.
+          </p>
+          <div class="experience__note">
+            <span class="mono-label">Note</span>
+            <p>Sample timeline entries &mdash; easily customized in <code>index.html</code>.</p>
+          </div>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline__rail" aria-hidden="true">
+            <div class="timeline__progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="mono-label">2024 &mdash; Present</span>
+              <span class="mono-label">Full-Time</span>
+            </div>
+            <h3 class="timeline-item__role">Senior Systems Engineer</h3>
+            <p class="timeline-item__org">Core Infrastructure Group &middot; Distributed Platforms</p>
+            <p class="timeline-item__desc">
+              Leading architecture for replicated state management, zero-downtime schema
+              migrations, and observability standards across multi-region cloud services.
+              Reduced P99 tail latency by 42% and annual compute spend by 28%.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Rust</span>
+              <span class="tag">Go</span>
+              <span class="tag">Kubernetes</span>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal style="--rd: 0.08s">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="mono-label">2022 &mdash; 2024</span>
+              <span class="mono-label">Full-Time</span>
+            </div>
+            <h3 class="timeline-item__role">Machine Learning Systems Engineer</h3>
+            <p class="timeline-item__org">Applied Intelligence Lab &middot; Inference &amp; Data</p>
+            <p class="timeline-item__desc">
+              Engineered GPU-accelerated serving pipelines, evaluation harnesses, and
+              hybrid retrieval layers supporting low-latency enterprise NLP workloads.
+              Established reproducible model benchmarking and SLO monitoring.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C++</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">CUDA</span>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-reveal style="--rd: 0.16s">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="mono-label">2020 &mdash; 2022</span>
+              <span class="mono-label">Research</span>
+            </div>
+            <h3 class="timeline-item__role">Graduate Research Assistant</h3>
+            <p class="timeline-item__org">Department of Computer Science &middot; Systems &amp; Theory</p>
+            <p class="timeline-item__desc">
+              Conducted empirical research on fault-tolerant consensus protocols and
+              columnar query execution engines. Mentored undergraduate software engineering
+              cohorts in algorithms, operating systems, and systems programming.
+            </p>
+            <div class="tag-row">
+              <span class="tag">LLVM</span>
+              <span class="tag">TLA+</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-item--edu" data-reveal style="--rd: 0.24s">
+            <div class="timeline-item__dot" aria-hidden="true"></div>
+            <div class="timeline-item__meta">
+              <span class="mono-label">Education</span>
+              <span class="mono-label">Honors</span>
+            </div>
+            <h3 class="timeline-item__role">M.Sc. / B.Sc. in Computer Science</h3>
+            <p class="timeline-item__org">Specialization: Distributed Systems, Algorithms &amp; Machine Learning</p>
+            <p class="timeline-item__desc">
+              Coursework spanning advanced algorithms, database internals, compiler construction,
+              statistical learning theory, and concurrent systems verification.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT / PRINCIPLES (BEIGE) ==================== -->
+    <section class="section section--beige" id="about">
+      <div class="container">
+        <div class="manifesto" data-reveal>
+          <span class="mono-label section-index">05 &mdash; Working Principles</span>
+          <blockquote class="manifesto__quote">
+            <span class="drop-cap">G</span>ood computer science disappears into reliability:
+            complex distributed tradeoffs distilled into software that feels <em>calm</em>,
+            <em>predictable</em>, and effortless to operate years after launch.
+          </blockquote>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle" data-reveal style="--rd: 0s">
+            <span class="mono-label">Principle 01</span>
+            <h3>Clarity over cleverness</h3>
+            <p>
+              Every abstraction carries a maintenance tax. I favor explicit invariants,
+              boring data structures, and readable code paths over brittle ingenuity.
+            </p>
+          </article>
+          <article class="principle" data-reveal style="--rd: 0.08s">
+            <span class="mono-label">Principle 02</span>
+            <h3>Measure before optimizing</h3>
+            <p>
+              Intuition guides hypotheses; profiling decides architecture. Performance work
+              begins with clean baselines, realistic load shapes, and repeatable traces.
+            </p>
+          </article>
+          <article class="principle" data-reveal style="--rd: 0.16s">
+            <span class="mono-label">Principle 03</span>
+            <h3>Built to endure change</h3>
+            <p>
+              Systems outlive their initial authors. Comprehensive telemetry, concise design
+              docs, and deterministic tests keep teams shipping confidently.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section--smoke contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__left" data-reveal>
+          <span class="mono-label section-index">06 &mdash; Correspondence</span>
+          <h2 class="contact__title">
+            Let&rsquo;s build something <em>lasting</em>.
+          </h2>
+          <p class="section-intro">
+            Available for principal engineering roles, research collaborations, architecture
+            reviews, and selective technical advisory. Expect a thoughtful reply within two
+            business days.
+          </p>
+
+          <div class="email-block">
+            <span class="mono-label">Direct Electronic Mail</span>
+            <div class="email-block__row">
+              <a href="mailto:hello@brosny.dev" class="email-link">hello@brosny.dev</a>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="hello@brosny.dev" aria-label="Copy email address">
+                <span class="copy-btn__text">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">GitHub <span>&#8599;</span></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn <span>&#8599;</span></a>
+            <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="social-link">Scholar <span>&#8599;</span></a>
+          </div>
+        </div>
+
+        <div class="contact__right" data-reveal style="--rd: 0.1s">
+          <form class="inquiry-form" id="inquiryForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name" class="mono-label">Full Name</label>
+                <input id="name" name="name" type="text" placeholder="Alex Morgan" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="email" class="mono-label">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="alex@company.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="topic" class="mono-label">Inquiry Type</label>
+              <select id="topic" name="topic">
+                <option value="role">Engineering or Research Role</option>
+                <option value="advisory">Architecture Advisory</option>
+                <option value="collaboration">Research Collaboration</option>
+                <option value="speaking">Speaking / Writing</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message" class="mono-label">Brief Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Share a brief overview of the role, problem space, or timeline..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary magnetic">
+                <span>Send Inquiry</span>
+                <span class="btn__arrow" aria-hidden="true">&#8594;</span>
+              </button>
+              <span class="form-hint mono-label" id="formStatus" role="status" aria-live="polite">
+                Preview mode &mdash; connects to Formspree / API
+              </span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER / COLOPHON ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <span class="brand__mark">Brosny<span class="accent-dot">.</span></span>
+          <p class="footer-colophon">
+            Designed with warm editorial restraint. Set in Instrument Serif, Inter, and
+            JetBrains Mono. Zero heavy frameworks.
+          </p>
+        </div>
+
+        <div class="footer-meta">
+          <div>
+            <span class="mono-label">Navigation</span>
+            <ul class="footer-links">
+              <li><a href="#work">Selected Work</a></li>
+              <li><a href="#capabilities">Capabilities</a></li>
+              <li><a href="#research">Research</a></li>
+              <li><a href="#experience">Experience</a></li>
+            </ul>
+          </div>
+          <div>
+            <span class="mono-label">Local Time</span>
+            <p class="footer-clock" id="localClock">--:--:--</p>
+            <p class="mono-label footer-tz">UTC+3</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span class="mono-label">&copy; 2026 Brosny &mdash; All Rights Reserved</span>
+        <a href="#top" class="back-to-top mono-label">Back to top &#8593;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CASE STUDY DRAWER MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-drawer" id="modalDrawer" tabindex="-1">
+      <div class="modal-drawer__bar">
+        <span class="mono-label" id="modalMeta">01 / DISTRIBUTED SYSTEMS</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close case study">
+          <span class="mono-label">Close</span>
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-drawer__content" id="modalContent">
+        <!-- Populated dynamically via script.js -->
+      </div>
+
+      <div class="modal-drawer__nav">
+        <button type="button" class="modal-nav-btn" id="modalPrev">
+          <span aria-hidden="true">&#8592;</span>
+          <span class="mono-label">Previous Study</span>
+        </button>
+        <button type="button" class="modal-nav-btn" id="modalNext">
+          <span class="mono-label">Next Study</span>
+          <span aria-hidden="true">&#8594;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
